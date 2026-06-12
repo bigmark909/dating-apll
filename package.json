@@ -1,0 +1,12 @@
+{
+  "name": "radius",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Radius - Hyper-local dating platform",
+  "scripts": {
+    "dev": "node backend/src/index.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "NODE_ENV=production node backend/src/index.js"
+  }
+}
